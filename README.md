@@ -27,10 +27,10 @@
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| 🤖 **[Invoice Bot](https://github.com/ArcGabito/invoice-bot)** | Lectura y extracción automática de datos de facturas mediante IA. | TypeScript, SQL Server, Ollama |
-| 📄 **[Document Bot](https://github.com/ArcGabito/document-bot)** | Clasificación y extracción inteligente de información de documentos. | Python, SQL Server, Ollama |
-| 📧 **[Email Bot](https://github.com/ArcGabito/email-bot)** | Clasificación, procesamiento y enrutamiento automático de correos electrónicos. | TypeScript, SQL Server, Ollama |
-| 🏦 **[Bank Bot](https://github.com/ArcGabito/bank-bot)** | Conciliación bancaria automática mediante procesamiento y emparejamiento de transacciones. | Python, Pandas, SQL Server, Ollama | 
+| 🤖 **[Invoice Bot](https://github.com/ArcGabito/invoice-bot)** | Lectura y extracción automática de datos de facturas mediante IA. | FastAPI, SQL Server, Ollama |
+| 📄 **[Document Bot](https://github.com/ArcGabito/document-bot)** | Clasificación y extracción inteligente de información de documentos. | FastAPI, SQL Server, Ollama |
+| 📧 **[Email Bot](https://github.com/ArcGabito/email-bot)** | Clasificación, procesamiento y enrutamiento automático de correos electrónicos. | FastAPI, SQL Server, Ollama |
+| 🏦 **[Bank Bot](https://github.com/ArcGabito/bank-bot)** | Conciliación bancaria automática mediante procesamiento y emparejamiento de transacciones. | FastAPI, SQL Server, Ollama | 
 
 ---
 
