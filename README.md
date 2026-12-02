@@ -11,8 +11,10 @@
 |---|---|---|
 | 🌀 **[Vortex ERP](https://github.com/ArcGabito/vortex-erp)** | ERP generalista con IA para automatizar procesos administrativos y optimizar la gestión operativa. | C#, MAUI, MSSQL, Azure |
 | 🌀 **[Vortex CRM](https://github.com/ArcGabito/vortex-crm)** | CRM con IA, automatización de ventas, seguimiento inteligente y analítica avanzada. | C#, MAUI, MSSQL, Azure |
+| 🌀 **[Vortex HRM](https://github.com/ArcGabito/vortex-hrm)** | Sistema de gestión de recursos humanos: colaboradores, contratos, asistencia, jornadas laborales, permisos y vacaciones. | C#, MAUI, MSSQL, Azure |
 | 🌀 **[Vortex WMS](https://github.com/ArcGabito/vortex-wms)** | WMS para logística de alto volumen: control de inventarios, picking, tracking. | C#, MAUI, MSSQL, Azure |
 | 🌀 **[Vortex POS](https://github.com/ArcGabito/vortex-pos)** | Punto de venta modular con inventario, facturación, reportes en tiempo real. | C#, MAUI, MSSQL, Azure |
+
 
 ### Sistemas Empresariales
 
